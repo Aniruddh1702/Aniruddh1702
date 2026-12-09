@@ -28,3 +28,13 @@ Currently exploring:
 
 ### Connect
 - GitHub: https://github.com/Aniruddh1702
+
+---
+
+## 🏆 Open Source Contributions
+
+### Blender
+- **[Improve Add Shader node documentation](https://projects.blender.org/blender/blender-manual/pulls/105597)** — Successfully merged.
+- Improved the documentation for Blender's Add Shader node.
+- Repository: [blender/blender-manual](https://projects.blender.org/blender/blender-manual)
+
